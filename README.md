@@ -1,7 +1,14 @@
 # Hi, I'm Mohammad Sherafat 👋
 
 **Software Engineer** (B.Sc. Software Engineering) based in Mashhad, Iran.
-I build backend services, web applications and desktop software, with a focus on clean, maintainable code.
+Working in software development since 2010. I build backend services, web applications and desktop software, with a focus on clean, maintainable code.
+
+## 🔭 Focus
+
+- Entrepreneurship, startup projects and software development
+- AI, cloud and distributed computing
+- Currently learning: storage engines and building database services
+- Looking to collaborate on advanced technical topics
 
 ## 🛠 Tech Stack
 
@@ -25,6 +32,7 @@ I build backend services, web applications and desktop software, with a focus on
 ## 📫 Contact
 
 - Email: [mohammad.sherafat.41@gmail.com](mailto:mohammad.sherafat.41@gmail.com)
+- Instagram: [@mohammad.sherafat.41](https://instagram.com/mohammad.sherafat.41)
 - Location: Mashhad, Iran
 
 ---
